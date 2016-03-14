@@ -5,6 +5,15 @@
 - Windows XP, 7, 8, 10
 - [AweSim Connect](https://apps.awesim.org/assets/wiag/connect/latest/AweSimConnect.exe) v0.90+
 
+###Setup
+
+These instructions will get a new user setup with AweSim Connect. You only need to do this if you don't already have AweSim Connect.
+
+1. Download and save [AweSim Connect](https://apps.awesim.org/assets/wiag/connect/latest/AweSimConnect.exe) somewhere on your local machine (e.g., on your Desktop or My Documents)
+2. Open AweSim Connect from the saved location.
+3. Type in your **AweSim** username and password and click the check box "Remember me".
+4. You can now close AweSim Connect and begin using the browser VFT Sim app. When you click appropriate links in the web app it should in turn open AweSim Connect for you.
+
 ###Examples
 
 Here you can find a multitude of example meshes. Some examples include constraint files as well as restart files.
