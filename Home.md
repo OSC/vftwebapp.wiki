@@ -2,6 +2,8 @@
 
 ###Examples
 
+Here you can find a multitude of example meshes. Some examples include constraint files as well as restart files.
+
 - bop
     - [bop.inp](uploads/bop.inp)
 - boss
