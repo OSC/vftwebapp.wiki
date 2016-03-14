@@ -3,26 +3,29 @@
 ###Requirements
 
 Required:
+
 - Windows XP, 7, 8, 10
 - [AweSim Connect](https://apps.awesim.org/assets/wiag/connect/latest/AweSimConnect.exe) v0.90+
 
 Optional:
-- [VFTSolid](uploads/VFTSolid.zip) (for Windows)
+
+- [VFTSolid](uploads/VFTSolid.zip) (Windows 32-bit)
 
 ###AweSim Connect Setup
 
 These instructions will get a new user setup with AweSim Connect. You only need
 to do this if you don't already have AweSim Connect.
 
-1. Download and save [AweSim Connect](https://apps.awesim.org/assets/wiag/connect/latest/AweSimConnect.exe) somewhere on your local machine (e.g., on your Desktop or My Documents)
+1. Download and save [AweSim Connect](https://apps.awesim.org/assets/wiag/connect/latest/AweSimConnect.exe) somewhere on your local machine (e.g., on your `Desktop` or `My Documents`)
 2. Open AweSim Connect from the saved location.
-3. Type in your **AweSim** username and password and click the check box "Remember me".
-4. You can now close AweSim Connect and begin using the browser VFT Sim app. When you click appropriate links in the web app it should in turn open AweSim Connect for you.
+3. Type in your **AweSim** `username` and `password`.
+4. Click the check box `Remember me`.
+5. You can now close AweSim Connect and begin using the browser VFT Sim app. When you click appropriate links in the web app it should in turn open AweSim Connect for you.
 
 ###VFT Workshop (03/15/16 - 03/17/16)
 
 The following powerpoint slides were given during the Spring 2016 VFT workshop
-hosted at the Ohio Supercomputer Center. You can find the example input meshes
+hosted at the [Ohio Supercomputer Center](https://www.osc.edu). You can find the example input meshes
 in the below Examples section.
 
 - Workshop Agenda ([Download](uploads/VFT_Training_Syllabus.docx))
