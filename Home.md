@@ -10,7 +10,7 @@
 - bracket 4welds
     - [bracket-4welds.inp](uploads/bracket-4welds.inp)
 - bracket 6welds
-    - [bracket-6welds.inp](uploads/bracket-6welds.inp)
+    - [bracket-6pass.inp](uploads/bracket-6pass.inp)
 - bracket continuous
     - [bracket.inp](uploads/bracket.inp)
     - [bracket-cont.constraints](uploads/bracket-cont.constraints)
