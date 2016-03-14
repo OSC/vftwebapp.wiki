@@ -41,7 +41,7 @@
     - [Tee2.inp](uploads/Tee2.inp)
     - restart
         - [tee2-res-step34.wrp](uploads/tee2-res-step34.wrp)
-        - [tee2-res-step34_flat.txt](uploads/tee2-res-step34_flat.txt)
+        - [tee2-res-step34_flat.text](uploads/tee2-res-step34_flat.text)
         - [compute_commands_all_profiles-res-step34.inp](uploads/compute_commands_all_profiles-res-step34.inp)
 - thick plate
     - [thickplate.inp](uploads/thickplate.inp)
