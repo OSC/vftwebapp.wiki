@@ -36,7 +36,7 @@ in the below Examples section.
     4. Intro to OSC HPC ([Download](uploads/Set-3-intro-to-osc-hpc-and-supercomputing.pptx))
     5. VFT Files ([Download](uploads/Set-4-VFT_files.pptx))
     6. VFT WARPD3D Solutions ([Download](uploads/Set-5-VFT_WARP3D_Solution_Description.pptx))
-- VFT Poster ([Download](VFT-OSCposter.pptx))
+- VFT Poster ([Download](uploads/VFT-OSCposter.pptx))
 
 ###Examples
 
