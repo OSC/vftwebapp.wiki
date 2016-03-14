@@ -11,16 +11,34 @@ Optional:
 
 ###AweSim Connect Setup
 
-These instructions will get a new user setup with AweSim Connect. You only need to do this if you don't already have AweSim Connect.
+These instructions will get a new user setup with AweSim Connect. You only need
+to do this if you don't already have AweSim Connect.
 
 1. Download and save [AweSim Connect](https://apps.awesim.org/assets/wiag/connect/latest/AweSimConnect.exe) somewhere on your local machine (e.g., on your Desktop or My Documents)
 2. Open AweSim Connect from the saved location.
 3. Type in your **AweSim** username and password and click the check box "Remember me".
 4. You can now close AweSim Connect and begin using the browser VFT Sim app. When you click appropriate links in the web app it should in turn open AweSim Connect for you.
 
+###VFT Workshop (03/15/16 - 03/17/16)
+
+The following powerpoint slides were given during the Spring 2016 VFT workshop
+hosted at the Ohio Supercomputer Center. You can find the example input meshes
+in the below Examples section.
+
+- Workshop Agenda ([Download](uploads/VFT_Training_Syllabus.docx))
+- Workshop Presentations
+    1. VFT Short Summary ([Download](uploads/Set-1-VFT_Short_Summary.pptx))
+    2. VFT App 1/2 ([Download](uploads/Set-2-VFT_App.pptx))
+    3. VFT App 2/2 ([Download](uploads/Set-2-VFT_App-mod.pptx))
+    4. Intro to OSC HPC ([Download](uploads/Set-3-intro-to-osc-hpc-and-supercomputing.pptx))
+    5. VFT Files ([Download](uploads/Set-4-VFT_files.pptx))
+    6. VFT WARPD3D Solutions ([Download](uploads/Set-5-VFT_WARP3D_Solution_Description.pptx))
+- VFT Poster ([Download](VFT-OSCposter.pptx))
+
 ###Examples
 
-Here you can find a multitude of example meshes. Some examples include constraint files as well as restart files.
+Here you can find a multitude of example meshes. Some examples include
+constraint files as well as restart files.
 
 | Example | Files |
 | ------- | ----- |
@@ -42,7 +60,8 @@ Here you can find a multitude of example meshes. Some examples include constrain
 
 ###Manuals
 
-Here you can find an array of manuals and documentation on the various VFT workflow components.
+Here you can find an array of manuals and documentation on the various VFT
+workflow components.
 
 - DOE Phase I SBIR Final Proposal ([Download](uploads/DOE_Phase_I_SBIR_Final.pdf))
 - VFT Simulations in WARP3D Presentation ([Download](uploads/VFT_update_Aug_4_2015.pptx))
