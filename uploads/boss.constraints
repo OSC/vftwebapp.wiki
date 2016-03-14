@@ -1,0 +1,9 @@
+!
+*echo off
+constraints
+   13 v 0 w 0
+   14 u 0 v 0 w 0
+   15 v 0
+   16 v 0
+!
+*echo on
