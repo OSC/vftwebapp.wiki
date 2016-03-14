@@ -4,6 +4,16 @@
 
 Here you can find a multitude of example meshes. Some examples include constraint files as well as restart files.
 
+| Example | Files |
+| ------- | ----- |
+| bop | [bop.inp](uploads/bop.inp) |
+| boss | [boss.inp](uploads/boss.inp)<br/>[boss.constraints](uploads/boss.constraints) |
+| bracket 4welds | [bracket-4welds.inp](uploads/bracket-4welds.inp) |
+| bracket 6welds | [bracket-6pass.inp](uploads/bracket-6pass.inp) |
+| bracket continuous | [bracket.inp](uploads/bracket.inp)<br />[bracket-cont.constraints](uploads/bracket-cont.constraints) |
+| butt weld thick | [butt.inp](uploads/butt.inp)<br />[butt.constraints](uploads/butt.constraints) |
+| cradle | [cradle.inp](uploads/cradle.inp) |
+
 - bop
     - [bop.inp](uploads/bop.inp)
 - boss
