@@ -39,3 +39,14 @@ Here you can find a multitude of example meshes. Some examples include constrain
 | submarine | [sub-femap.inp](uploads/sub-femap.inp) |
 | tee2 | [Tee2.inp](uploads/Tee2.inp)<br />[tee2-res-step34.wrp](uploads/tee2-res-step34.wrp)<br />[tee2-res-step34_flat.text](uploads/tee2-res-step34_flat.text)<br />[compute_commands_all_profiles-res-step34.inp](uploads/compute_commands_all_profiles-res-step34.inp) |
 | thick plate | [thickplate.inp](uploads/thickplate.inp) |
+
+###Manuals
+
+Here you can find an array of manuals and documentation on the various VFT workflow components.
+
+- DOE Phase I SBIR Final Proposal ([Download](uploads/DOE_Phase_I_SBIR_Final.pdf))
+- VFT Simulations in WARP3D Presentation ([Download](uploads/VFT_update_Aug_4_2015.pptx))
+- CTSP User Manual ([Download](uploads/CTSP-SOLID.doc))
+- CTSP Publication ([Download](uploads/CTSP-WeldingJournal.doc))
+- UMAT User Manual ([Download](uploads/umat35-weld.doc))
+- Paraview Guide ([Download](http://www.paraview.org/paraview-downloads/download.php?submit=Download&version=v5.0&type=data&os=all&downloadFile=ParaViewGuide-CE-v5.0.0.pdf))
