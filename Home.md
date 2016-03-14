@@ -5,6 +5,10 @@
 - Windows XP, 7, 8, 10
 - [AweSim Connect](https://apps.awesim.org/assets/wiag/connect/latest/AweSimConnect.exe) v0.90+
 
+Optional
+
+- [VFTSolid](uploads/VFTSolid.zip) (32 bit)
+
 ###AweSim Connect Setup
 
 These instructions will get a new user setup with AweSim Connect. You only need to do this if you don't already have AweSim Connect.
