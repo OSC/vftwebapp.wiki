@@ -7,7 +7,7 @@ Required:
 - [AweSim Connect](https://apps.awesim.org/assets/wiag/connect/latest/AweSimConnect.exe) v0.90+
 
 Optional:
-- [VFTSolid](uploads/VFTSolid.zip) (32 bit)
+- [VFTSolid](uploads/VFTSolid.zip) (for Windows)
 
 ###AweSim Connect Setup
 
