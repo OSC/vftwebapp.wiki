@@ -1,5 +1,10 @@
 #Documentation
 
+###Requirements
+
+- Windows XP, 7, 8, 10
+- [AweSim Connect](https://apps.awesim.org/assets/wiag/connect/latest/AweSimConnect.exe) v0.90+
+
 ###Examples
 
 Here you can find a multitude of example meshes. Some examples include constraint files as well as restart files.
