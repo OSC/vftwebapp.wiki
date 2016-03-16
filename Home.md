@@ -9,7 +9,7 @@ Required:
 
 Optional:
 
-- [VFTSolid](uploads/VFTSolid.zip) (Windows 32-bit)
+- [VFTSolid](uploads/VFTSolid_v1.0.14.zip) v1.0.14 (Windows 32-bit)
 
 ###AweSim Connect Setup
 
