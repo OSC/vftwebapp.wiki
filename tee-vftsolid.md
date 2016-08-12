@@ -1,20 +1,11 @@
-#Setup weld passes using **VFTSolid**
+#Setup weld passes using **VFTSolid** for Tee weld
 
 This tutorial gives you a brief introduction in how to use the feature-filled
 **VFTSolid** GUI. This in no way shows you all the options **VFTSolid** has to offer,
 but gets your feet wet with a minimalistic walk through on setting up a Tee
 weld.
 
-1. Start by creating a working directory if you don't already have one with
-   your uploaded files. You will need the Tee mesh file as well as its material
-   file.
-
-2. You will then launch the **VFTSolid** GUI by double clicking the **VFTSolid** icon
-   on your desktop.
-
-    ![](uploads/tee-vftsolid-00.0.png)
-
-3. You will be presented with the **VFTSolid** GUI.
+3. Launch the **VFTSolid** GUI within a VNC window
 
     ![](uploads/tee-vftsolid-01.0.png)
 
@@ -220,5 +211,3 @@ weld.
     ![](uploads/tee-vftsolid-33.0.png)
 
 36. You are now done with the VFTSolid portion of this example and can close down VFTSolid if you wish.
-
-37. We will want to run the thermal solver on this weld next: [Run CTSP](tee-ctsp)
