@@ -60,7 +60,7 @@ constraint files as well as restart files.
 | submarine          | [sub-femap.inp](uploads/sub-femap.inp)                                                                                                                                                                                                                             |                                  |
 | tee2               | [Tee2.inp](uploads/Tee2.inp)<br />[tee2-res-step34.wrp](uploads/tee2-res-step34.wrp)<br />[tee2-res-step34_flat.text](uploads/tee2-res-step34_flat.text)<br />[compute_commands_all_profiles-res-step34.inp](uploads/compute_commands_all_profiles-res-step34.inp) | [Tee2 Walkthrough](tee-vftsolid) |
 | thick plate        | [thickplate.inp](uploads/thickplate.inp)                                                                                                                                                                                                                           |                                  |
-| nozzle             | [nar_gap_nozzel.inp](uploads/nar_gap_nozzel.inp)                                                                                                                                                                                                                   |                                  |
+| nozzle             | [nar_gap_nozzle.inp](uploads/nar_gap_nozzle.inp)                                                                                                                                                                                                                   |                                  |
 
 ###Manuals
 
