@@ -87,5 +87,5 @@ workflow components.
 
 - [VFT WRS References](uploads/Selected-VFT-WRS-paper-References.docx)
 - [VFT WRS Theory References](uploads/Selected-VFT-WRS-Theory-paper-References.docx)
-- [VFT WRS Validation References](uploads/Selected-VFT-WRS-Valication-paper-References.docx)
-- [VFT WRS Crack Growth References](uploads/Selected-VFT-WRS Crack-Growth-paper-References.docx)
+- [VFT WRS Validation References](uploads/Selected-VFT-WRS-Validation-paper-References.docx)
+- [VFT WRS Crack Growth References](uploads/Selected-VFT-WRS-Crack-Growth-paper-References.docx)
