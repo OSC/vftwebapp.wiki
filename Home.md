@@ -1,6 +1,6 @@
-#Documentation
+# Documentation
 
-###Requirements
+### Requirements
 
 Required:
 
@@ -16,11 +16,11 @@ Optional:
 - [VFTSolid v1.2.18](uploads/VFTSolid_v1.2.18.zip) Win32 (Nov. 7, 2016)
 - [VFTSolid v1.2.17](uploads/VFTSolid_v1.2.17.zip) Win32 (Nov. 7, 2016)
 
-###Tutorial
+### Tutorial
 
 [Download the Tutorial](#)
 
-###AweSim Connect Setup
+### AweSim Connect Setup
 
 These instructions will get a new user setup with AweSim Connect. You only need
 to do this if you don't already have AweSim Connect.
@@ -31,7 +31,7 @@ to do this if you don't already have AweSim Connect.
 4. Click the check box `Remember me`.
 5. You can now close AweSim Connect and begin using the browser VFT Sim app. When you click appropriate links in the web app it should in turn open AweSim Connect for you.
 
-###VFT Workshop (03/15/16 - 03/17/16)
+### VFT Workshop (03/15/16 - 03/17/16)
 
 The following powerpoint slides were given during the Spring 2016 VFT workshop
 hosted at the [Ohio Supercomputer Center](https://www.osc.edu). You can find the example input meshes
@@ -47,7 +47,7 @@ in the below Examples section.
     6. VFT WARPD3D Solutions ([Download](uploads/Set-5-VFT_WARP3D_Solution_Description.pptx))
 - VFT Poster ([Download](uploads/VFT-OSCposter.pptx))
 
-###Examples
+### Examples
 
 Here you can find a multitude of example meshes. Some examples include
 constraint files as well as restart files.
@@ -71,7 +71,7 @@ constraint files as well as restart files.
 | thick plate        | [thickplate.inp](uploads/thickplate.inp)                                                                                                                                                                                                                           |                                  |
 | nozzle             | [nar_gap_nozzle.inp](uploads/nar_gap_nozzle.inp)                                                                                                                                                                                                                   |                                  |
 
-###Manuals
+### Manuals
 
 Here you can find an array of manuals and documentation on the various VFT
 workflow components.
