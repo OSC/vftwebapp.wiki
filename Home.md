@@ -82,3 +82,10 @@ workflow components.
 - CTSP Publication ([Download](uploads/CTSP-WeldingJournal.doc))
 - UMAT User Manual ([Download](uploads/umat35-weld.doc))
 - Paraview Guide ([Download](http://www.paraview.org/paraview-downloads/download.php?submit=Download&version=v5.0&type=data&os=all&downloadFile=ParaViewGuide-CE-v5.0.0.pdf))
+
+### VFT References
+
+- [VFT WRS References](uploads/Selected-VFT-WRS-paper-References.docx)
+- [VFT WRS Theory References](uploads/Selected-VFT-WRS-Theory-paper-References.docx)
+- [VFT WRS Validation References](uploads/Selected-VFT-WRS-Valication-paper-References.docx)
+- [VFT WRS Crack Growth References](uploads/Selected-VFT-WRS Crack-Growth-paper-References.docx)
