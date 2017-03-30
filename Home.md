@@ -16,9 +16,9 @@ Optional:
 - [VFTSolid v1.2.18](uploads/VFTSolid_v1.2.18.zip) Win32 (Nov. 7, 2016)
 - [VFTSolid v1.2.17](uploads/VFTSolid_v1.2.17.zip) Win32 (Nov. 7, 2016)
 
-### Tutorial
+### Final Report, Tutorial, and VFT/AweSim Manual
 
-[Download the Tutorial](#)
+[Download the Document](#)
 
 ### AweSim Connect Setup
 
