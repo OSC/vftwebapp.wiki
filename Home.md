@@ -19,7 +19,7 @@ Optional:
 ### Final Report, Tutorial, and VFT/AweSim Manual
 
 Download the
-[VFT_Report_Tutorial_Manual.docx](uploads/VFT_Report_Tutorial_Manual.pdf) for
+[VFT_Report_Tutorial_Manual.pdf](uploads/VFT_Report_Tutorial_Manual.pdf) for
 further details on the VFT weld simulation program.
 
 ### Examples
