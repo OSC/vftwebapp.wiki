@@ -18,7 +18,19 @@ Optional:
 
 ### Final Report, Tutorial, and VFT/AweSim Manual
 
-[Download the Document](#)
+Download the
+[VFT_Report_Tutorial_Manual.docx](uploads/VFT_Report_Tutorial_Manual.docx) for
+further details on the VFT weld simulation program.
+
+### Examples
+
+Here you can find a multitude of example problems. Some examples include their
+corresponding tutorials for these problems which was taken from the manual.
+
+- Description of example problems with pictures
+  ([VFT_Example_Problems.docx](uploads/VFT_Example_Problems.docx))
+- Input files for all 22 example problems
+  ([VFT_Examples.zip](uploads/VFT_Examples.zip))
 
 ### AweSim Connect Setup
 
@@ -46,30 +58,6 @@ in the below Examples section.
     5. VFT Files ([Download](uploads/Set-4-VFT_files.pptx))
     6. VFT WARPD3D Solutions ([Download](uploads/Set-5-VFT_WARP3D_Solution_Description.pptx))
 - VFT Poster ([Download](uploads/VFT-OSCposter.pptx))
-
-### Examples
-
-Here you can find a multitude of example meshes. Some examples include
-constraint files as well as restart files.
-
-| Example            | Files                                                                                                                                                                                                                                                              | Walkthrough                      |
-| -------            | -----                                                                                                                                                                                                                                                              | -----------                      |
-| bop                | [bop.inp](uploads/bop.inp)                                                                                                                                                                                                                                         |                                  |
-| boss               | [boss.inp](uploads/boss.inp)<br/>[boss.constraints](uploads/boss.constraints)                                                                                                                                                                                      |                                  |
-| bracket 4welds     | [bracket-4welds.inp](uploads/bracket-4welds.inp)                                                                                                                                                                                                                   |                                  |
-| bracket 6welds     | [bracket-6pass.inp](uploads/bracket-6pass.inp)                                                                                                                                                                                                                     |                                  |
-| bracket continuous | [bracket.inp](uploads/bracket.inp)<br />[bracket-cont.constraints](uploads/bracket-cont.constraints)                                                                                                                                                               |                                  |
-| butt weld thick    | [butt.inp](uploads/butt.inp)<br />[butt.constraints](uploads/butt.constraints)                                                                                                                                                                                     |                                  |
-| cradle             | [cradle.inp](uploads/cradle.inp)                                                                                                                                                                                                                                   |                                  |
-| frame              | [four_corners.inp](uploads/four_corners.inp)<br />[four_corners.msh](uploads/four_corners.msh)<br />[four_corners.VFTr](uploads/four_corners.VFTr)                                                                                                                 |                                  |
-| lap                | [lap.inp](uploads/lap.inp)<br />[lap.constraints](uploads/lap.constraints)                                                                                                                                                                                         |                                  |
-| pipe               | [pipe.inp](uploads/pipe.inp)<br />[edbud_bc.inp](uploads/edbud_bc.inp)                                                                                                                                                                                             |                                  |
-| rr8                | [rr8-1_bc.inp](uploads/rr8-1_bc.inp)<br />[plate_complex.inp](uploads/plate_complex.inp)                                                                                                                                                                           |                                  |
-| sae                | [sae.inp](uploads/sae.inp)<br />[material650.dat](uploads/material650.dat)                                                                                                                                                                                         |                                  |
-| submarine          | [sub-femap.inp](uploads/sub-femap.inp)                                                                                                                                                                                                                             |                                  |
-| tee2               | [Tee2.inp](uploads/Tee2.inp)<br />[tee2-res-step34.wrp](uploads/tee2-res-step34.wrp)<br />[tee2-res-step34_flat.text](uploads/tee2-res-step34_flat.text)<br />[compute_commands_all_profiles-res-step34.inp](uploads/compute_commands_all_profiles-res-step34.inp) | [Tee2 Walkthrough](tee-vftsolid) |
-| thick plate        | [thickplate.inp](uploads/thickplate.inp)                                                                                                                                                                                                                           |                                  |
-| nozzle             | [nar_gap_nozzle.inp](uploads/nar_gap_nozzle.inp)                                                                                                                                                                                                                   |                                  |
 
 ### Manuals
 
