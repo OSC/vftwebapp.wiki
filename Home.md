@@ -37,7 +37,7 @@ that walk you through from the modeling of the weld using the VFT tool all the
 way to visualizing the results in Paraview. Final weld residual pattern seen
 below (from tutorial):
 
-![](uploads/head-weld-result.jpg "Weld Residual Pattern")
+![weld residual pattern](uploads/head-weld-result.jpg "Weld Residual Pattern")
 
 ### AweSim Connect Setup
 
