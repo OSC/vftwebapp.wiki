@@ -32,6 +32,13 @@ corresponding tutorials for these problems which was taken from the manual.
 - Input files for all 22 example problems
   ([VFT_Examples.zip](uploads/VFT_Examples.zip))
 
+For example, there is a tutorial for a head weld that includes detailed steps
+that walk you through from the modeling of the weld using the VFT tool all the
+way to visualizing the results in Paraview. Final weld residual pattern seen
+below (from tutorial):
+
+![](uploads/head-weld-result.jpg "Weld Residual Pattern")
+
 ### AweSim Connect Setup
 
 These instructions will get a new user setup with AweSim Connect. You only need
