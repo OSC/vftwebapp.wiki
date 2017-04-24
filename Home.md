@@ -9,6 +9,7 @@ Required:
 
 Optional:
 
+- [VFTSolid v1.3.2](uploads/VFTSolid_v1.3.2.zip) Win32 (Apr. 24, 2017)
 - [VFTSolid v1.3.1](uploads/VFTSolid_v1.3.1.zip) Win32 (Dec. 30, 2016)
 - [VFTSolid v1.3.0](uploads/VFTSolid_v1.3.0.zip) Win32 (Dec. 22, 2016)
 - [VFTSolid v1.2.20](uploads/VFTSolid_v1.2.20.zip) Win32 (Nov. 21, 2016)
