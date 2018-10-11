@@ -1,9 +1,9 @@
-#Setup weld passes using **VFTSolid** for Tee weld
+# Setup weld passes using **VFTSolid** for Tee weld
 
 This tutorial gives you a brief introduction in how to use the feature-filled
 **VFTSolid** GUI. This in no way shows you all the options **VFTSolid** has to offer,
 but gets your feet wet with a minimalistic walk through on setting up a Tee
-weld.
+weld. 
 
 3. Launch the **VFTSolid** GUI within a VNC window
 
