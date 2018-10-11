@@ -36,7 +36,7 @@ Note: This is a quick summmary of content of VFT App Slide ([Download](uploads/S
     4. Switch from Welding Parameters tab to **Weld Pass Location** tab
     5. Choose **iso_A508c2_ORNL** in the Choose Weld Material Set field
     6. Choose items from Weld pass/plate location field and click the corresponding points on the object
-![items](uploads/testcase3.png)
+![items](uploads/testcase3.JPG)
     7. Click **Create** button
 8. Export Files
     1. Choose File->Export->CTSP Files
