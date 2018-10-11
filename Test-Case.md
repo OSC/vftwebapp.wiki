@@ -26,4 +26,4 @@
     2. Choose one from available materials
     3. Click `Create`
 6. Click Mesh->BCs->Add by node click
-
+![constraint](uploads/testcase1.png)
