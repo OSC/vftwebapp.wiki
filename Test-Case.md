@@ -1,9 +1,9 @@
 Note: This is a quick summmary of content of VFT App Slide ([Download](uploads/Set-2-VFT_App-mod.pptx))
 #### Step 1 Prepare Environment 
 1. Install [AweSim Connect](https://github.com/OSC/osc-connect/releases/download/0.97.6689.16821/AweSimConnect.exe) to local computer
-2. Install [vftwebapp](https://github.com/AweSim-OSC/vftwebapp#development)
-3. Download Input files([VFT_Examples.zip](uploads/VFT_Examples.zip)) to local computer
-
+2. Download Input files([VFT_Examples.zip](uploads/VFT_Examples.zip)) to local computer
+3. Install [vftwebapp](https://github.com/AweSim-OSC/vftwebapp#development)
+4. Open the app
 #### Step 2 Upload Input file
 1. Click **Add meshes...** button
 2. Open VFT_Examples/lap/lap.inp
