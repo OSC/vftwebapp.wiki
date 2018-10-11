@@ -48,7 +48,7 @@ below (from tutorial):
 These instructions will get a new user setup with AweSim Connect. You only need
 to do this if you don't already have AweSim Connect.
 
-1. Download and save [AweSim Connect](https://apps.awesim.org/assets/wiag/connect/latest/AweSimConnect.exe) somewhere on your local machine (e.g., on your `Desktop` or `My Documents`)
+1. Download and save [AweSim Connect](https://github.com/OSC/osc-connect/releases/download/0.97.6689.16821/AweSimConnect.exe) somewhere on your local machine (e.g., on your `Desktop` or `My Documents`)
 2. Open AweSim Connect from the saved location.
 3. Type in your **AweSim** `username` and `password`.
 4. Click the check box `Remember me`.
