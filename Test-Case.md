@@ -29,13 +29,13 @@ Note: This is a quick summmary of content of VFT App Slide ([Download](uploads/S
 6. Click Mesh->BCs->Add by node click and add constraints to the object
 ![constraint](uploads/testcase1.png)
 7. Click Weld paramters->Create WP to end run->Full section
-    1. Choose **Lap Joint** from Joint Type dropdown
+    1. Choose **Lap Joint** from Joint Type drop-down list
     2. In highlighted plate thickness section, enter 12.7 in **Plate 1** and **Plate2** fields
     2. Switch from CTSP Inputs tab to **Welding Parameters** tab 
     3. Click **WeldParam1** in the Choose Weld Parameter Set field
     4. Switch from Welding Parameters tab to **Weld Pass Location** tab
     5. Choose **iso_A508c2_ORNL** in the Choose Weld Material Set field
-    6. Choose items from Weld pass/plate location field and click the corresponding points on the object
+    6. Choose items from **Weld pass/plate location** field and click the corresponding points on the object
 ![items](uploads/testcase3.JPG)
     7. Click **Create** button
 8. Export Files
