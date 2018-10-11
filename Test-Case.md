@@ -1,3 +1,4 @@
+Note: This is a quick summmary of content of VFT App Slide ([Download](uploads/Set-2-VFT_App-mod.pptx))
 #### Step 1 Prepare Environment 
 1. Install [AweSim Connect](https://github.com/OSC/osc-connect/releases/download/0.97.6689.16821/AweSimConnect.exe)
 2. Install [vftwebapp](https://github.com/AweSim-OSC/vftwebapp#development)
@@ -34,7 +35,7 @@
     3. Click **WeldParam1** in the Choose Weld Parameter Set field
     4. Switch from Welding Parameters tab to **Weld Pass Location** tab
     5. Choose **iso_A508c2_ORNL** in the Choose Weld Material Set field
-    6. Choose item from Weld pass/plate location field and click the points on the object
+    6. Choose items from Weld pass/plate location field and click the corresponding points on the object
 ![items](uploads/testcase3.png)
     7. Click **Create** button
 8. Export Files
@@ -52,7 +53,7 @@
         6. Click **OK** button (Your second column is adjusted automatically by the app)
         7. Click **OK** button
         8. Click **OK** button
-        9. Close window and go back to awesim
+        9. Close the window and go back to awesim site
 9. Click **Stop** button on Listing Sessions page
 10. Click **Confirm**   
 #### Step 5 Thermal stage
@@ -72,9 +73,9 @@
 3. Click **Launch with Awesim Connect**
 4. Click *Apply* in *Properties*
 5. Close the window
-#### Step 5 Thermal Paraview
-1. Click **Thermal** button in the **results** column
+#### Step 8 Structural Paraview
+1. Click **Structural** button in the **results** column
 2. Wait for loading
 3. Click **Launch with Awesim Connect**
-4. Click *Apply* in *Properties*
-5. Close the window
+4. Click **Apply** in *Properties*
+5. Close the window 
