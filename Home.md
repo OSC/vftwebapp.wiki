@@ -8,7 +8,7 @@ Test case below in powerpoint `VFT App 1/2 (Download)` and input files to use `I
 Required:
 
 - Windows XP, 7, 8, 10
-- [AweSim Connect](https://apps.awesim.org/assets/wiag/connect/latest/AweSimConnect.exe) v0.90+
+- [AweSim Connect](https://github.com/OSC/osc-connect/releases/download/0.97.6689.16821/AweSimConnect.exe) v0.90+
 
 Optional:
 
