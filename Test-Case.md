@@ -21,14 +21,14 @@ This is a quick summmary of VFT App Slides ([Download](uploads/Set-2-VFT_App-mod
 2. Wait for vnc window and use VFTSolid for the following steps 
 3. Click File->Open->ImportAba
    1. Choose **lap.inp** and click `open` button
-4. Click Weld parameters->create->create
-5. Click Material Properties->create
+4. Click Weld->Weld parameters->create->create
+5. Click Weld->Material Properties->create
     1. Click **Choose Mechanical Property File for Isotropic**
     2. Choose **iso_A508c2_ORNL** from available materials
     3. Click **Create**
 6. Click Mesh->BCs->Add by node click and add constraints to the object
    ![constraint](uploads/testcase1.png)
-7. Click Weld paramters->Create WP to end run->Full section
+7. Click Weld->Create WP to end run->Full section
     1. Choose **Lap Joint** from Joint Type drop-down list
     2. In highlighted plate thickness section, enter 12.7 in **Plate 1** and **Plate2** fields
     2. Switch from CTSP Inputs tab to **Welding Parameters** tab 
